@@ -1,73 +1,51 @@
-# React + TypeScript + Vite
+# Privacy Policy for AttendanceS
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**Effective Date:** December 8, 2026
 
-Currently, two official plugins are available:
+Simusolar Limited ("we," "our," or "us") built the **AttendanceS** mobile application (the "App") as a productivity tool for tracking work attendance. This Privacy Policy explains how information is handled when you use our App.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## 1. Information We Collect and How It Is Stored
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+AttendanceS is designed to operate locally on your device without an external server or cloud database.
 
-## Expanding the ESLint configuration
+* **User-Provided Information:** The App allows you to enter your name and record check-in and check-out timestamps to calculate daily and monthly worked hours.
+* **Local Storage Only:** All data you enter—including your name and attendance history—is stored exclusively on your device's internal storage. We do not transmit, upload, or store your attendance records or personal details on any external servers controlled by us.
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## 2. Data Sharing and Third Parties
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+We do not sell, rent, trade, or share your personal information or attendance data with any third parties, advertisers, or analytics providers. Because your data remains strictly on your device, we have no access to your records.
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+## 3. Permissions
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+The App does not request access to sensitive device permissions such as your camera, microphone, contacts, or precise GPS location.
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+## 4. Data Retention and Deletion
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+Since all information is stored locally on your device, you retain full control over your data:
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+* You can view or manage your attendance history directly within the App.
+* You can permanently delete all stored data at any time by clearing the App's storage/cache in your device's **Settings > Apps** menu, or by uninstalling the App.
+
+## 5. Children's Privacy
+
+AttendanceS is a workplace and personal productivity utility and is not directed at children under the age of 13. We do not knowingly collect personal information from children.
+
+## 6. Security
+
+We value your trust in using our App. While no method of electronic storage on a mobile device is **100%** immune to physical device compromise, keeping your data strictly offline ensures it cannot be intercepted over the internet. We recommend securing your device with a PIN, password, or biometric lock.
+
+## 7. Changes to This Privacy Policy
+
+We may update this Privacy Policy from time to time (for example, if we add cloud sync or new features in future updates). Any changes will be posted on this page with an updated "Effective Date."
+
+## 8. Contact Us
+
+If you have any questions or suggestions about this Privacy Policy, please contact us at:
+
+* **Company:** Simusolar Limited
+* **Website:** [https://simusolar.com](https://simusolar.com)
+* **Email:** [info@simusolar.com](mailto:info@simusolar.com)
+* **Phone:** +255 752 520 215 / 0800 780 036
+* **Address:** 9 Eyasi Road, Mikocheni B, Kinondoni, Dar es Salaam, Tanzania
